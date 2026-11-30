@@ -10,4 +10,5 @@ const enigmes = [
     "Je suis le royaume de l'hiver, même au cœur de l'été. Ici, le temps semble s'arrêter et les choses attendent patiemment leur prochain repas.",
     "Je suis le gardien de ceux qui partent et de ceux qui reviennent. Je porte sur mes épaules des voyageurs qui ne marchent jamais seuls. Quand le froid arrive, ils viennent se réfugier chez moi.",
     "Là où les vêtements prennent leur bain.",
+    "Je veille sur de précieux trésors et je porte fièrement trois marques de noblesse. Mais aujourd'hui, le plus précieux des secrets se trouve à l'intérieur de moi.",
 ];
