@@ -1,7 +1,7 @@
 const enigmes = [
     "Je donne toujours l'heure, mais elle n'est correcte plus que deux fois par jour, pourtant j'ai longtemps rythmé les journées. Mon cœur s'est arrêté, mais je garde encore quelques secrets. Cherche là où le temps semble s'être endormi. ",
-    "Dernier venu pour réchauffer les cœurs, mais pas que. Cherche là où les flammes dansent.",
     "Je raconte des histoires et je fais voyager sans quitter le canapé. Mais aujourd'hui, oublie ce que je montre et regarde plutôt ce que je cache.",
+    "Dernier venu pour réchauffer les cœurs, mais pas que. Cherche là où les flammes dansent.",
     "Je suis proche de tes rêves, mais je ne dors jamais. Je garde parfois de quoi réaliser quelques envies. Cherche là où les petites fortunes passent la nuit.",
     "Je reçois des nouvelles de loin, parfois bonnes, parfois moins bonnes. Je n'ai ni bouche ni voix, mais on vient régulièrement me rendre visite.",
     "Juste au-dessus de l'endroit où l'eau coule sans rivière, se cache un petit royaume derrière deux portes. On y range de quoi se refaire une beauté, mais aujourd'hui, un autre trésor s'y est glissé.",
