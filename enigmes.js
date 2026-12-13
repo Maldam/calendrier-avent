@@ -12,4 +12,5 @@ const enigmes = [
     "Là où les vêtements prennent leur bain.",
     "Je veille sur de précieux trésors et je porte fièrement trois marques de noblesse. Mais aujourd'hui, le plus précieux des secrets se trouve à l'intérieur de moi.",
     "Autrefois utile pour cuire du pain, aujourd'hui décoratif, bientôt de retour aux fourneaux."
+    "Je reprends le flambeau de l'énigme d'hier, mais avec un peu plus de technologie."
 ];
