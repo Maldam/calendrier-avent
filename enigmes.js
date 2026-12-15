@@ -13,5 +13,6 @@ const enigmes = [
     "Je veille sur de précieux trésors et je porte fièrement trois marques de noblesse. Mais aujourd'hui, le plus précieux des secrets se trouve à l'intérieur de moi.",
     "Autrefois utile pour cuire du pain, aujourd'hui décoratif, bientôt de retour aux fourneaux.",
     "Je reprends le flambeau de l'énigme d'hier, mais avec un peu plus de technologie.",
-    "Je veille sur le roi de Noël, juste à ses pieds, là où les surprises viennent se déposer."
+    "Je veille sur le roi de Noël, juste à ses pieds, là où les surprises viennent se déposer.",
+    "Je garde soigneusement les assiettes à l'abri, empilées les unes sur les autres."
 ];
