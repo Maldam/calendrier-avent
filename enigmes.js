@@ -15,5 +15,6 @@ const enigmes = [
     "Je reprends le flambeau de l'énigme d'hier, mais avec un peu plus de technologie.",
     "Je veille sur le roi de Noël, juste à ses pieds, là où les surprises viennent se déposer.",
     "Je garde soigneusement les assiettes à l'abri, empilées les unes sur les autres.",
-    "Je renferme des breuvages qui réchauffent les cœurs, mais mieux vaut ne pas en abuser."
+    "Je renferme des breuvages qui réchauffent les cœurs, mais mieux vaut ne pas en abuser.",
+    "Je me cache sous la maison, entourée de bouteilles qui attendent leur prochaine dégustation."
 ];
