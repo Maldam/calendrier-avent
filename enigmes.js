@@ -17,5 +17,6 @@ const enigmes = [
     "Je garde soigneusement les assiettes à l'abri, empilées les unes sur les autres.",
     "Je renferme des breuvages qui réchauffent les cœurs, mais mieux vaut ne pas en abuser.",
     "Je me cache sous la maison, entourée de bouteilles qui attendent leur prochaine dégustation.",
-    "Autrefois indispensable pour assembler les tissus, aujourd'hui je garde encore le souvenir des belles coutures."
+    "Autrefois indispensable pour assembler les tissus, aujourd'hui je garde encore le souvenir des belles coutures.",
+    "Pars explorer la grotte qui se cache dans la chambre du prince des chats."
 ];
