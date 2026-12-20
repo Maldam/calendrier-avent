@@ -18,5 +18,6 @@ const enigmes = [
     "Je renferme des breuvages qui réchauffent les cœurs, mais mieux vaut ne pas en abuser.",
     "Je me cache sous la maison, entourée de bouteilles qui attendent leur prochaine dégustation.",
     "Autrefois indispensable pour assembler les tissus, aujourd'hui je garde encore le souvenir des belles coutures.",
-    "Pars explorer la grotte qui se cache dans la chambre du prince des chats."
+    "Pars explorer la grotte qui se cache dans la chambre du prince des chats.",
+    "Je mène vers un royaume de poussière et de vieux souvenirs. Cherche juste derrière mon entrée."
 ];
