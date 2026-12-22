@@ -20,5 +20,6 @@ const enigmes = [
     "Autrefois indispensable pour assembler les tissus, aujourd'hui je garde encore le souvenir des belles coutures.",
     "Pars explorer la grotte qui se cache dans la chambre du prince des chats.",
     "Je mène vers un royaume de poussière et de vieux souvenirs. Cherche juste derrière mon entrée.",
-    "Face à l'écran où défilent mille histoires, cherche sous le trône de celui qui commande la télécommande."
+    "Face à l'écran où défilent mille histoires, cherche sous le trône de celui qui commande la télécommande.",
+    "Je fais le tour du roi de Noël, sur mes rails je transporte bien plus que des voyageurs."
 ];
